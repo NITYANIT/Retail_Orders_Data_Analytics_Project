@@ -53,7 +53,7 @@ The dataset contains retail order information with the following 16 columns:
 | Technology | Purpose |
 |---|---|
 | Python | Data loading and processing |
-| Pandas | Data manipulation and exploration |
+| Pandas | Data manipulation and exploration(understanding data structure) and analysis |
 | SQL Server | Relational database for storing data |
 | SQL | Querying and analyzing retail data |
 | SQLAlchemy | Connecting Python with SQL Server |
