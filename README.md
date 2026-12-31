@@ -54,6 +54,7 @@ The dataset contains retail order information with the following 16 columns:
 |---|---|
 | Python | Data loading and processing |
 | Pandas | Data manipulation and exploration(understanding data structure) and analysis |
+NumPy is mainly used for numerical computations, whereas Pandas provides convenient tools for working with structured, tabular data.
 | SQL Server | Relational database for storing data |
 | SQL | Querying and analyzing retail data |
 | SQLAlchemy | Connecting Python with SQL Server |
